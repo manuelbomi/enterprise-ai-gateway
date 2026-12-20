@@ -41,7 +41,7 @@ Imagine you join a company as the **AI Architect**. The CTO says: *"We want all 
 This project is your answer to that ask.
 
 It is a **fully functional enterprise AI platform** that you can:
-- Clone and run locally in 5 minutes
+- Clone and run locally in 5 minutse
 - Customise and deploy to Kubernetes for a real company
 - Use as a teaching tool to explain enterprise AI architecture to stakeholders
 
