@@ -168,7 +168,7 @@ It is a **fully functional enterprise AI platform** that you can:
 │               │  [ Teams & Policies ]  [ Create User ]                      │
 │  💬 Chat      │                                                             │
 │  📊 Dashboard │  ┌── Create Team ──────────────────────────────────────┐   │
-│  ⚙️  Admin     │  │                                                     │   │
+│  ⚙️  Admin    │  │                                                     │   │
 │               │  │  Team Name: [ Engineering              ]             │   │
 │               │  │  Slug:      [ engineering  ]  (auto-generated)       │   │
 │               │  │                                                     │   │
@@ -374,7 +374,7 @@ This is LiteLLM's killer feature for enterprise SLAs: **provider outage ≠ serv
 
 **1. Clone and configure**
 ```bash
-git clone https://github.com/YOUR_USERNAME/enterprise-ai-gateway.git
+git clone https://github.com/manuelbomi/enterprise-ai-gateway.git
 cd enterprise-ai-gateway
 
 # Copy the env template
